@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Vapor Trail</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script></head><body>
+<div id="menu"><h1>Vapor Trail</h1><div id="list"></div><p id="info"></p>
+<select id="mode"><option value="1">1 v 1 duel</option><option value="3">3 v 3</option><option value="6">6 v 6 furball</option><option value="0">Free flight</option></select>
+<button id="go">Take off</button><small>Click to capture mouse. W/S throttle, A/D roll, Q/E yaw, click fire, Space missile, X flares, G gear, F flaps, Z zoom, S brakes, Tab target, C look, V cockpit, L lead circle, Esc releases mouse.</small></div>
+<div id="hud" hidden><pre id="stats"></pre><div id="dmg"></div><div id="msg"></div>
+<i id="aim"></i><i id="nose">+</i><i id="lead"></i><i id="tgt"></i>
+<div id="touch"><div id="opts"><label>Swipe <input id="sens" type="range" min=".4" max="2" step=".1" value="1"></label> <label><input id="joy" type="checkbox"> Joystick</label></div><div id="stick" hidden><b></b></div><input id="thr" type="range" min="0" max="110" value="90">
+<div id="btns"><button data-k="fire">Guns</button><button data-k="Space">Missile</button><button data-k="KeyX">Flare</button><button data-k="KeyG">Gear</button><button data-k="KeyF">Flaps</button><button data-k="KeyZ">Zoom</button><button data-k="KeyA">Roll L</button><button data-k="KeyD">Roll R</button><button data-k="KeyC">Eye</button><button data-k="Tab">Target</button><button data-k="KeyV">View</button></div></div></div>
+<div id="end" hidden></div>
+<div id="rotate">Turn your phone sideways to fly.</div>
+<script type="module" src="main.js"></script></body></html>
